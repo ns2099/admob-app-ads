@@ -3,16 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ultimate Player Match - Developer</title>
+  <title>Ultimate Player Match - Developer / app-ads.txt</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; color: #333; }
-    h1 { color: #111; }
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1.5rem; color: #333; line-height: 1.5; }
+    h1 { color: #111; font-size: 1.5rem; }
+    h2 { color: #333; font-size: 1.1rem; margin-top: 1.5rem; }
+    p { margin: 0.5rem 0; }
+    .box { background: #f5f5f5; border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.25rem; margin: 1rem 0; font-family: ui-monospace, monospace; font-size: 0.9rem; word-break: break-all; }
     .muted { color: #666; font-size: 0.9rem; }
+    ul { margin: 0.5rem 0; padding-left: 1.25rem; }
+    a { color: #1976d2; }
   </style>
 </head>
 <body>
-  <h1>Ultimate Player Match</h1>
-  <p>Resmi geliştirici sayfası. AdMob doğrulaması için <code>app-ads.txt</code> bu alan adında yayınlanmaktadır.</p>
-  <p class="muted">Official developer site. <code>app-ads.txt</code> is published here for AdMob verification (iOS & Android).</p>
+  <h1>Ultimate Player Match – Developer</h1>
+  <p class="muted">Resmi geliştirici sayfası. AdMob app-ads.txt doğrulaması için kullanılır (iOS & Android).</p>
+
+  <h2>1. app-ads.txt – IAB Tech Lab spec</h2>
+  <p>Make sure you've created an <strong>app-ads.txt</strong> file using the spec provided by <a href="https://iabtechlab.com/ads-txt/" target="_blank" rel="noopener">IAB Tech Lab</a>.</p>
+
+  <h2>2. Snippet for app-ads.txt</h2>
+  <p>Copy and paste the following code snippet into your app-ads.txt file:</p>
+  <div class="box">google.com, pub-2738155335226204, DIRECT, f08c47fec0942fa0</div>
+
+  <h2>3. Where to publish</h2>
+  <p>Publish your app-ads.txt on the <strong>root of your developer website</strong> (for example, <code>sampledomain.com/app-ads.txt</code>).</p>
+  <p>Make sure the domain is entered exactly as listed on Google Play or the App Store.</p>
+  <p>On this site, the file is available at: <a href="./app-ads.txt">app-ads.txt</a>.</p>
+
+  <h2>4. Verify in AdMob</h2>
+  <p><strong>Crawl your app-ads.txt file</strong> to verify your app. We'll do a few checks to make sure the app-ads.txt is found and formatted correctly. This typically takes a few moments, but sometimes takes longer.</p>
 </body>
 </html>
